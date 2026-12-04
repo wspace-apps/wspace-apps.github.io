@@ -1,0 +1,19 @@
+:root { --bg: #f4efe6; --card: #fffaf3; --text: #5a4436; --sub: #8a7262; --accent: #b0567a; --line: #e8dccd; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, "Hiragino Maru Gothic ProN", "Hiragino Sans", sans-serif; line-height: 1.85; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 16px 64px; }
+h1 { font-size: 1.9rem; margin: 0 0 4px; }
+h2 { font-size: 1.25rem; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+h3 { font-size: 1.02rem; margin: 24px 0 4px; }
+p, li { margin: 0 0 10px; }
+a { color: var(--accent); }
+.lead { color: var(--sub); }
+.hero { text-align: center; }
+.hero img { width: 120px; height: 120px; border-radius: 27px; box-shadow: 0 4px 16px rgba(90,68,54,.15); }
+.card { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; text-decoration: none; color: inherit; }
+.card img { width: 64px; height: 64px; border-radius: 15px; flex: none; }
+.card strong { display: block; font-size: 1.1rem; }
+.card span { color: var(--sub); font-size: .92rem; }
+.q { font-weight: bold; }
+nav { margin-top: 32px; font-size: .95rem; }
+footer { margin-top: 48px; text-align: center; color: var(--sub); font-size: .85rem; }
